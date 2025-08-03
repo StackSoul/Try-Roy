@@ -1,0 +1,135 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production builds
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Large files and uploads
+uploads/
+recordings/
+test_formats/
+*.mp3
+*.mp4
+*.wav
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flac
+*.aac
+*.ogg
+*.m4a
+
+# Test files
+test_*.mp3
+test_*.mp4
+test_*.pdf
+large_test_files/
+
+# Project directories to exclude
+try-roy-export/
+try-roy-fixed/
+attached_assets/
+migrations/
+test/
+
+# Additional files to exclude
+*.traineddata
+
+# Deployment and temporary files
+*.tar.gz
+*.zip
+aws/
+awscliv2.zip
+docker-package/
+eb-*/
+lambda-package/
+deployment-package/
+aws-deployment-package/
+
+# Test and cookie files
+cookies*.txt
+test_*.js
+test_*.txt
+test_*.html
+test_*.mp3
+test_*.pdf
+test-*.js
+admin_test_cookies.txt
+
+# AWS and deployment scripts
+aws-*.sh
+aws-*.md
+deploy-*.sh
+setup-*.sh
+apply-*.sh
+validate-*.sh
+lambda-*.sh
+*-deploy*.sh
+buildspec*.yml
+apprunner.yaml
+amplify.yml
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!components.json
+
+# Docker files (except main)
+Dockerfile.*
+!Dockerfile
+
+# Documentation (except essential)
+*.md
+!README.md
+!replit.md
+
+# Cookie files
+cookies*.txt
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp

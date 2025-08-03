@@ -1,0 +1,4 @@
+TRANSCRIPTIONS_BUCKET=tryroy-transcriptions-1754034797
+DOCUMENTS_BUCKET=tryroy-documents-1754034797
+AUDIO_BUCKET=tryroy-audio-recordings-1754034797
+BACKUPS_BUCKET=tryroy-backups-1754034797
